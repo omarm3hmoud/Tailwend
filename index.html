@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <title>Tailwind css | Korsat X Parmaga</title>
+
+    <link href="./dist/output.css" rel="stylesheet">
+</head>
+
+<body class="text-gray-300 bg-gray-900 font-body ">
+    <div class="main-container px-10 md:grid md:grid-cols-3">
+        <div class="navigation text-left  md:block mb-5"> 
+            <div class="title text-3xl md:text-4xl font-bold py-5 md:p-5 border-b mb-5 border-gray-300 text-secondry-100">KORSAT <span class="text-secondry-200">x</span> PARMAGA</div>
+            <div>
+                <div class="bg-red-400 w-5 h"></div>
+            </div>
+
+            <div class="links">
+                <div class="link flex justify-start items-center font-semibold px-5 py-3 border-r-2 bg-gray-600 bg-opacity-20 gap-5 cursor-pointer transition ease-out duration-200">
+                    <div class="icon  text-xl"><i class='bx bx-home'></i></div>
+                    <div class="text font-bold text-gray-50">Home</div>
+                    
+                </div>
+
+                <div class="link flex justify-start items-center px-5 py-3 gap-5 hover:bg-gray-600 hover:bg-opacity-20 cursor-pointer transition ease-out duration-200">
+                    <div class="icon  text-xl"><i class='bx bx-help-circle' ></i></div>
+                    <div class="text">About</div>
+                    
+                </div>
+
+                <div class="link flex justify-start items-center px-5 py-3 gap-5 hover:bg-gray-600 hover:bg-opacity-20 cursor-pointer transition ease-out duration-200 ">
+                    <div class="icon  text-xl"><i class='bx bx-envelope'></i></div>
+                    <div class="text">Contact</div>
+                    
+                </div>
+            </div>
+        </div>
+
+       <main class="col-span-2 pt-5 pl-5">
+             <header class="header flex justify-between items-center  border-b border-gray-300">
+            <div class="title">
+                <div class="main-title font-bold text-4xl md:text-6xl">Games</div>
+                <div class="sub-title font-semibold text:2xl md:text-3xl text-green-500">For Gamers</div>
+            </div>
+
+            <div class="user flex gap-5 justify-end items-start top-0">
+                <div class=" btn">Log in</div>
+                <div class=" btn">Sign up</div>
+            </div>
+            </header>
+
+            <div class="games">
+                <section>
+                    <div class="title font-bold text-3xl text-yellow-500 mt-7 py-5 mb-5 border-b border-yellow-500">Latest Games</div>
+                    <div class="cards grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+                        <div class="card">
+                            <div class="image h-full w-full"><img src="img/assassins-creed-mirage.jpg" class="h-full w-full object-cover"></div>
+                            <div class="title ">
+                                <div class="main-title font-bold">Assassin's Creed Mirage</div>
+                                <div class="sub-title">Developers: Ubisoft</div>
+                            </div>
+                            <div class="badge">
+                                <span class="icon"><i class='bx bxs-star'></i></span>
+                                <span class="text">4.5 / 5</span>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="image h-full w-full"><img src="img/assassins-creed-mirage.jpg" class="h-full w-full object-cover"></div>
+                            <div class="title ">
+                                <div class="main-title font-bold">Assassin's Creed Mirage</div>
+                                <div class="sub-title">Developers: Ubisoft</div>
+                            </div>
+                            <div class="badge">
+                                <span class="icon"><i class='bx bxs-star'></i></span>
+                                <span class="text">4.5 / 5</span>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="image h-full w-full"><img src="img/assassins-creed-mirage.jpg" class="h-full w-full object-cover"></div>
+                            <div class="title ">
+                                <div class="main-title font-bold">Assassin's Creed Mirage</div>
+                                <div class="sub-title">Developers: Ubisoft</div>
+                            </div>
+                            <div class="badge">
+                                <span class="icon"><i class='bx bxs-star'></i></span>
+                                <span class="text">4.5 / 5</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <div class="title font-bold text-3xl text-yellow-500 mt-7 py-5 mb-5 border-b border-yellow-500">Most Popular</div>
+                </section>
+
+                <div class="load-more font-semibold text-xl bg-gray-500 bg-secondry flex justify-center py-2 ">
+                    <a href="#" class=" hover:text-white hover:text-2xl transition ease-out duration-200">Load More</a>
+                </div>
+            </div>
+       </main>
+
+    </div>
+
+</body>
+
+</html>
